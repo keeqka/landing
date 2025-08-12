@@ -24,20 +24,23 @@ export function Testimonials() {
           <h2 className="text-3xl font-bold mb-12 md:hidden">Client reviews</h2>
           <div className="grid gap-8 md:grid-cols-2 mb-12">
             {testimonials.map((testimonial, i) => (
-              <blockquote key={i} className="bg-gray-800 p-6 rounded-lg shadow">
-                <p className="text-gray-300 italic">"{testimonial.quote}"</p>
-                <footer className="mt-4 text-sm font-semibold text-gray-400">
+              <blockquote
+                key={i}
+                className="bg-white/10 backdrop-blur-xl p-6 rounded-2xl border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105"
+              >
+                <p className="text-gray-200 italic">"{testimonial.quote}"</p>
+                <footer className="mt-4 text-sm font-semibold text-gray-300">
                   — {testimonial.author}
                 </footer>
               </blockquote>
             ))}
           </div>
-          
+
           {/* Навигационные кнопки */}
           <div className="flex flex-wrap justify-center gap-4">
             <button
               onClick={() => scrollToSection("cta")}
-              className="bg-blue-500 text-white px-8 py-4 rounded-full text-lg hover:bg-blue-600 transition"
+              className="bg-blue-500/80 backdrop-blur-xl text-white px-8 py-4 rounded-2xl border border-blue-400/30 shadow-2xl hover:bg-blue-500/90 transition-all duration-300 hover:scale-105"
             >
               Start Your Project
             </button>

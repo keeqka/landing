@@ -30,10 +30,10 @@ export function Features() {
             {features.map((feature, i) => (
               <div
                 key={i}
-                className="p-6 bg-gray-800 rounded-lg shadow hover:shadow-lg transition"
+                className="p-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105"
               >
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-gray-400">{feature.text}</p>
+                <h3 className="text-xl font-semibold mb-2 text-white">{feature.title}</h3>
+                <p className="text-gray-300">{feature.text}</p>
               </div>
             ))}
           </div>
@@ -42,13 +42,13 @@ export function Features() {
           <div className="flex flex-wrap justify-center gap-4">
             <button
               onClick={() => scrollToSection("process")}
-              className="bg-gray-800 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition"
+              className="bg-white/10 backdrop-blur-xl text-white px-6 py-3 rounded-2xl border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105"
             >
               View Process →
             </button>
             <button
               onClick={() => scrollToSection("portfolio")}
-              className="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition"
+              className="bg-blue-500/80 backdrop-blur-xl text-white px-6 py-3 rounded-2xl border border-blue-400/30 shadow-2xl hover:bg-blue-500/90 transition-all duration-300 hover:scale-105"
             >
               See Our Work
             </button>

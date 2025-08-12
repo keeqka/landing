@@ -15,24 +15,24 @@ export function Portfolio() {
             {[1, 2, 3].map((i) => (
               <div
                 key={i}
-                className="bg-gray-800 rounded-lg h-64 flex items-center justify-center"
+                className="bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 shadow-2xl h-64 flex items-center justify-center hover:bg-white/15 transition-all duration-300 hover:scale-105"
               >
-                <span className="text-gray-500">Screenshot {i}</span>
+                <span className="text-gray-300">Screenshot {i}</span>
               </div>
             ))}
           </div>
-          
+
           {/* Навигационные кнопки */}
           <div className="flex flex-wrap justify-center gap-4">
             <button
               onClick={() => scrollToSection("testimonials")}
-              className="bg-gray-800 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition"
+              className="bg-white/10 backdrop-blur-xl text-white px-6 py-3 rounded-2xl border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105"
             >
               Read Reviews →
             </button>
             <button
               onClick={() => scrollToSection("cta")}
-              className="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition"
+              className="bg-blue-500/80 backdrop-blur-xl text-white px-6 py-3 rounded-2xl border border-blue-400/30 shadow-2xl hover:bg-blue-500/90 transition-all duration-300 hover:scale-105"
             >
               Start Project
             </button>
