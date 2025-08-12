@@ -20,9 +20,12 @@ const features = [
 export function Features() {
   return (
     <FadeInWhenVisible>
-      <section id="features" className="py-20 bg-transparent">
+      <section
+        id="features"
+        className="snap-start min-h-screen flex flex-col justify-center py-20 bg-transparent"
+      >
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold mb-12">Why choose us</h2>
+          <h2 className="text-3xl font-bold mb-12 md:hidden">Why choose us</h2>
           <div className="grid gap-8 md:grid-cols-3 mb-12">
             {features.map((feature, i) => (
               <div

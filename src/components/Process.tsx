@@ -27,9 +27,12 @@ const processSteps = [
 export function Process() {
   return (
     <FadeInWhenVisible>
-      <section id="process" className="py-20 bg-transparent">
+      <section
+        id="process"
+        className="snap-start min-h-screen flex flex-col justify-center py-20 bg-transparent"
+      >
         <div className="container mx-auto px-6">
-          <h2 className="text-3xl font-bold text-center mb-16 text-white">
+          <h2 className="text-3xl font-bold text-center mb-16 text-white md:hidden">
             Development process
           </h2>
 

@@ -4,7 +4,7 @@ import { FadeInWhenVisible } from "./FadeInWhenVisible";
 export function Hero() {
   return (
     <FadeInWhenVisible>
-      <header id="hero" className="relative min-h-screen flex flex-col justify-center items-center px-6 text-center pt-16">
+      <header id="hero" className="snap-start min-h-screen flex flex-col justify-center items-center px-6 text-center">
         <h1 className="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
           Creating mobile apps <br /> that users love
         </h1>

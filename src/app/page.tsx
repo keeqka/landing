@@ -1,16 +1,33 @@
 "use client";
+import { useEffect } from "react";
 import {
-  Navigation,
   Hero,
   Features,
   Process,
   Portfolio,
   Testimonials,
   CTA,
-  Footer,
+  SectionIndicator,
 } from "../components";
+import { scrollToNextSection, scrollToPrevSection } from "../utils/scroll";
 
 export default function Home() {
+  // Обработка клавиатурной навигации
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "ArrowDown" || event.key === "PageDown") {
+        event.preventDefault();
+        scrollToNextSection();
+      } else if (event.key === "ArrowUp" || event.key === "PageUp") {
+        event.preventDefault();
+        scrollToPrevSection();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
   return (
     <div
       className="min-h-screen flex flex-col text-white"
@@ -22,14 +39,17 @@ export default function Home() {
         `,
       }}
     >
-      <Navigation />
-      <Hero />
-      <Features />
-      <Process />
-      <Portfolio />
-      <Testimonials />
-      <CTA />
-      <Footer />
+      <SectionIndicator />
+
+      {/* Snap-scroll контейнер с скрытой полосой прокрутки */}
+      <div className="snap-y snap-mandatory h-screen overflow-y-scroll scrollbar-hide">
+        <Hero />
+        <Features />
+        <Process />
+        <Portfolio />
+        <Testimonials />
+        <CTA />
+      </div>
     </div>
   );
 }

@@ -5,9 +5,12 @@ import { scrollToSection } from "../utils/scroll";
 export function Portfolio() {
   return (
     <FadeInWhenVisible>
-      <section id="portfolio" className="py-20 bg-transparent">
+      <section
+        id="portfolio"
+        className="snap-start min-h-screen flex flex-col justify-center py-20 bg-transparent"
+      >
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold mb-12">Our work</h2>
+          <h2 className="text-3xl font-bold mb-12 md:hidden">Our work</h2>
           <div className="grid gap-8 md:grid-cols-3 mb-12">
             {[1, 2, 3].map((i) => (
               <div
